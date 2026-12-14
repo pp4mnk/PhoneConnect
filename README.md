@@ -704,9 +704,7 @@ PhoneConnect/
     └── launcher/
 ```
 
-Guarda el logotipo que hemos creado con el nombre `phoneconnect.png` en la raíz del repositorio para que aparezca automáticamente en el README.
 
-**Descripción breve para GitHub:**
 
 > A lightweight Android screen mirroring and control utility for Puppy Linux, integrating scrcpy and ADB into an easy-to-install PET package. Developed by pp4mnk.
 
@@ -720,4 +718,39 @@ Guarda el logotipo que hemos creado con el nombre `phoneconnect.png` en la raíz
 ![Architecture](https://img.shields.io/badge/Architecture-x86__64-lightgrey.svg)
 ![Android](https://img.shields.io/badge/Android-Compatible-green.svg)
 ![Developer](https://img.shields.io/badge/Developer-pp4mnk-blue.svg)
+
+
+IMPORTANTE-  IMPORTANT
+
+Copyright & Author Attribution
+Copyright © 2026 PP4MNK.
+
+This software includes original work by PP4MNK.
+
+In accordance with Sections 7(b) and 7(c) of the GNU GPLv3, all redistributions of PP4MNK's original contributions, whether modified or unmodified, must:
+- Preserve the original copyright notice.
+- Clearly acknowledge PP4MNK as the original author of those contributions.
+- Retain this attribution in the source code or appropriate legal notices.
+- Clearly identify modified versions and their respective changes.
+- Avoid any misrepresentation of the original authorship.
+All third-party components remain subject to their respective licenses and copyrights.
+
+Original author: PP4MNK
+GitHub: https://github.com/pp4mnk
+🇪🇸 Derechos de autor y reconocimiento de autoría
+Copyright © 2026 PP4MNK.
+
+Este software incorpora trabajo original de PP4MNK.
+
+De conformidad con los apartados 7(b) y 7(c) de la licencia GNU GPLv3, toda redistribución de las aportaciones originales de PP4MNK, modificadas o sin modificar, deberá:
+- Conservar el aviso original de copyright.
+- Reconocer claramente a PP4MNK como autor original de dichas aportaciones.
+- Mantener este reconocimiento en el código fuente o en los avisos legales correspondientes.
+- Identificar claramente las versiones modificadas y sus respectivos cambios.
+- Evitar cualquier atribución falsa o engañosa de la autoría original.
+Todos los componentes de terceros conservarán sus respectivas licencias y derechos de autor.
+
+Autor original: PP4MNK
+GitHub: https://github.com/pp4mnk
+
 
